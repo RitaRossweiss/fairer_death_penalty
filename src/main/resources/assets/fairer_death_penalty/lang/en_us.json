@@ -1,0 +1,13 @@
+{
+  "itemGroup.fairer_death_penalty": "Example Mod Tab",
+  "block.fairer_death_penalty.example_block": "Example Block",
+  "item.fairer_death_penalty.example_item": "Example Item",
+
+  "fairer_death_penalty.configuration.title": "Fairer Death Penalty Configs",
+  "fairer_death_penalty.configuration.section.fairer_death_penalty.common.toml": "Fairer Death Penalty Configs",
+  "fairer_death_penalty.configuration.section.fairer_death_penalty.common.toml.title": "Fairer Death Penalty Configs",
+  "fairer_death_penalty.configuration.items": "Item List",
+  "fairer_death_penalty.configuration.logDirtBlock": "Log Dirt Block",
+  "fairer_death_penalty.configuration.magicNumberIntroduction": "Magic Number Text",
+  "fairer_death_penalty.configuration.magicNumber": "Magic Number"
+}
